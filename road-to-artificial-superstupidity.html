@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8f5ef">
+  <meta name="description" content="The Road to Artificial Superstupidity — a satire by Christophe de Landtsheer, in English, Spanish and French.">
+  <title>The Road to Artificial Superstupidity — Christophe de Landtsheer</title>
+  <style>
+    :root { --paper:#f8f5ef; --ink:#282a27; --muted:#6c6c64; --accent:#843f37; --rule:#d9d3c9; --shade:#eae5db; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:Georgia,"Times New Roman",serif; -webkit-font-smoothing:antialiased; }
+    .masthead { border-bottom:1px solid var(--rule); }
+    .masthead-inner { max-width:1060px; min-height:76px; margin:0 auto; padding:18px 28px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .identity { font:700 0.73rem/1.5 Arial,Helvetica,sans-serif; letter-spacing:0.17em; text-transform:uppercase; color:var(--accent); text-decoration:none; }
+    .identity:hover { text-decoration:underline; }
+    .languages { display:flex; align-items:center; gap:5px; font:600 0.78rem/1 Arial,Helvetica,sans-serif; }
+    .languages a { display:inline-flex; align-items:center; min-width:45px; min-height:38px; justify-content:center; border:1px solid transparent; border-radius:3px; color:var(--muted); text-decoration:none; letter-spacing:.07em; padding:0 9px; }
+    .languages a:hover, .languages a:focus-visible { border-color:var(--accent); outline:none; }
+    .languages a[aria-current="page"] { background:var(--ink); color:var(--paper); }
+    .content-area { max-width:760px; margin:0 auto; padding:68px 28px 90px; }
+    .eyebrow { margin:0 0 25px; font:500 .83rem/1.5 Arial,Helvetica,sans-serif; letter-spacing:.025em; color:var(--muted); }
+    h1 { font-size:clamp(2.55rem,6.9vw,4.8rem); font-weight:400; letter-spacing:-.043em; line-height:1.095; margin:0; text-wrap:balance; overflow-wrap:break-word; }
+    .accent-line { width:54px; height:3px; background:var(--accent); margin-top:36px; margin-bottom:40px; }
+    .text-content { font-size:clamp(1.12rem,2.4vw,1.29rem); line-height:1.76; letter-spacing:.001em; }
+    .paragraph { margin:0 0 1.15em; }
+    .milestone { font-size:1.13em; line-height:1.35; font-weight:600; letter-spacing:-.016em; margin:2.2em 0 .8em; color:var(--accent); }
+    .paragraph:last-child { margin-top:1.65em; }
+    .edition + .edition { border-top:1px solid var(--rule); margin-top:68px; padding-top:42px; }
+    body[data-language] .edition { display:none; }
+    body[data-language="en"] #edition-en,
+    body[data-language="es"] #edition-es,
+    body[data-language="fr"] #edition-fr { display:block; }
+    .foot { border-top:1px solid var(--rule); font:0.78rem/1.7 Arial,Helvetica,sans-serif; color:var(--muted); }
+    .foot-inner { max-width:1060px; margin:0 auto; padding:25px 28px 36px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+    .foot a { color:var(--accent); text-underline-offset:3px; }
+    @media (max-width:600px) {
+      .masthead-inner { padding:12px 20px; min-height:65px; }
+      .identity { font-size:.68rem; letter-spacing:.10em; max-width:125px; }
+      .languages { gap:1px; }
+      .languages a { min-width:40px; padding:0 7px; }
+      .content-area { padding:43px 22px 70px; }
+      .eyebrow { margin-bottom:21px; }
+      .accent-line { margin-top:29px; margin-bottom:32px; }
+      .milestone { margin-top:1.9em; }
+    }
+    @media print {
+      :root { --paper:#fff; --ink:#000; }
+      .masthead { display:none; }
+      .content-area { max-width:none; padding:0; }
+      .text-content { font-size:12pt; }
+      .edition { break-after:page; }
+      .foot { display:none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="identity" href="https://accidentalx.github.io/">OEUVRE / CHRISTOPHE DE LANDTSHEER</a>
+      <nav class="languages" aria-label="Choose language">
+        <a href="?lang=en" data-lang="en" hreflang="en">EN</a>
+        <a href="?lang=es" data-lang="es" hreflang="es">ES</a>
+        <a href="?lang=fr" data-lang="fr" hreflang="fr">FR</a>
+      </nav>
+    </div>
+  </header>
+  <main class="content-area">
+  <article id="edition-en" class="edition" lang="en" aria-labelledby="title-en">
+    <header class="work-header">
+      <p class="eyebrow">Christophe de Landtsheer <span aria-hidden="true">·</span> 2026</p>
+      <h1 id="title-en">THE ROAD TO ARTIFICIAL SUPERSTUPIDITY</h1>
+      <div class="accent-line" aria-hidden="true"></div>
+    </header>
+    <div class="text-content">
+      <p class="paragraph">Much has been written about the transition from artificial narrow intelligence (ANI) to artificial general intelligence (AGI) and, ultimately, artificial superintelligence (ASI).</p>
+      <p class="paragraph">Surprisingly little attention has been devoted to the corresponding developments in artificial stupidity.</p>
+      <p class="paragraph">Three technological milestones deserve particular attention.</p>
+      <h2 class="milestone">Artificial Narrow Stupidity (ANS)</h2>
+      <p class="paragraph">A machine capable of being stupid within a specific domain.</p>
+      <p class="paragraph">Considerable progress has already been made in this field, although researchers rarely acknowledge it as such.</p>
+      <h2 class="milestone">Artificial General Stupidity (AGS)</h2>
+      <p class="paragraph">A machine capable of being stupid in unfamiliar circumstances, without having received any specific training in the stupidities appropriate to those circumstances.</p>
+      <p class="paragraph">This would constitute a significant technological breakthrough.</p>
+      <h2 class="milestone">Artificial Superstupidity (ASS)</h2>
+      <p class="paragraph">A machine capable of surpassing human stupidity across virtually all domains.</p>
+      <p class="paragraph">Given humanity&#x27;s remarkable achievements in this field, the magnitude of the technological challenge should not be underestimated.</p>
+      <p class="paragraph">An important research question remains unresolved: will artificial general intelligence and artificial general stupidity emerge independently, or will progress in one accelerate progress in the other?</p>
+      <p class="paragraph">If the latter hypothesis proves correct, Kurzweil&#x27;s singularity might well be the point at which human and artificial stupidity merge into an unprecedented form of superstupidity.</p>
+      <p class="paragraph">The implications for humanity are difficult to assess.</p>
+      <p class="paragraph">Fortunately, we have already begun delegating their assessment to artificial intelligence.</p>
+    </div>
+  </article>
+  <article id="edition-es" class="edition" lang="es" aria-labelledby="title-es">
+    <header class="work-header">
+      <p class="eyebrow">Christophe de Landtsheer <span aria-hidden="true">·</span> 2026</p>
+      <h1 id="title-es">EL CAMINO HACIA LA SUPERESTUPIDEZ ARTIFICIAL</h1>
+      <div class="accent-line" aria-hidden="true"></div>
+    </header>
+    <div class="text-content">
+      <p class="paragraph">Mucho se ha escrito sobre la transición de la inteligencia artificial estrecha (ANI) a la inteligencia artificial general (AGI) y, finalmente, a la superinteligencia artificial (ASI).</p>
+      <p class="paragraph">Sorprendentemente, se ha prestado muy poca atención a los avances correspondientes en el ámbito de la estupidez artificial.</p>
+      <p class="paragraph">Tres hitos tecnológicos merecen especial atención.</p>
+      <h2 class="milestone">Estupidez Artificial Estrecha (ANS)</h2>
+      <p class="paragraph">Una máquina capaz de ser estúpida en un ámbito específico.</p>
+      <p class="paragraph">Ya se han logrado avances considerables en este campo, aunque los investigadores rara vez los reconocen como tales.</p>
+      <h2 class="milestone">Estupidez Artificial General (AGS)</h2>
+      <p class="paragraph">Una máquina capaz de ser estúpida en circunstancias desconocidas, sin haber recibido ningún entrenamiento específico en las estupideces propias de dichas circunstancias.</p>
+      <p class="paragraph">Esto constituiría un importante avance tecnológico.</p>
+      <h2 class="milestone">Superestupidez Artificial (ASS)</h2>
+      <p class="paragraph">Una máquina capaz de superar la estupidez humana en prácticamente todos los ámbitos.</p>
+      <p class="paragraph">Dados los extraordinarios logros de la humanidad en este campo, no conviene subestimar la magnitud del desafío tecnológico.</p>
+      <p class="paragraph">Una importante cuestión de investigación sigue sin resolverse: ¿surgirán la inteligencia artificial general y la estupidez artificial general de manera independiente, o acelerarán los avances en una los avances en la otra?</p>
+      <p class="paragraph">Si esta última hipótesis resulta acertada, la singularidad de Kurzweil bien podría ser el punto en el que la estupidez humana y la artificial se fusionen en una forma inédita de superestupidez.</p>
+      <p class="paragraph">Las implicaciones para la humanidad son difíciles de evaluar.</p>
+      <p class="paragraph">Afortunadamente, ya hemos empezado a delegar su evaluación en la inteligencia artificial.</p>
+    </div>
+  </article>
+  <article id="edition-fr" class="edition" lang="fr" aria-labelledby="title-fr">
+    <header class="work-header">
+      <p class="eyebrow">Christophe de Landtsheer <span aria-hidden="true">·</span> 2026</p>
+      <h1 id="title-fr">EN ROUTE VERS LA SUPERBÊTISE ARTIFICIELLE</h1>
+      <div class="accent-line" aria-hidden="true"></div>
+    </header>
+    <div class="text-content">
+      <p class="paragraph">On a beaucoup écrit sur le passage de l’intelligence artificielle étroite (ANI) à l’intelligence artificielle générale (AGI) et, finalement, à la superintelligence artificielle (ASI).</p>
+      <p class="paragraph">Étonnamment peu d’attention a été accordée aux développements correspondants dans le domaine de la bêtise artificielle.</p>
+      <p class="paragraph">Trois étapes technologiques méritent une attention particulière.</p>
+      <h2 class="milestone">Artificial Narrow Stupidity (ANS) — Bêtise artificielle étroite</h2>
+      <p class="paragraph">Une machine capable de faire preuve de bêtise dans un domaine spécifique.</p>
+      <p class="paragraph">Des progrès considérables ont déjà été réalisés dans ce domaine, bien que les chercheurs les reconnaissent rarement comme tels.</p>
+      <h2 class="milestone">Artificial General Stupidity (AGS) — Bêtise artificielle générale</h2>
+      <p class="paragraph">Une machine capable de faire preuve de bêtise dans des circonstances inédites, sans avoir reçu de formation spécifique aux bêtises propres à ces circonstances.</p>
+      <p class="paragraph">Cela constituerait une avancée technologique majeure.</p>
+      <h2 class="milestone">Artificial Superstupidity (ASS) — Superbêtise artificielle</h2>
+      <p class="paragraph">Une machine capable de surpasser la bêtise humaine dans pratiquement tous les domaines.</p>
+      <p class="paragraph">Compte tenu des remarquables réalisations de l’humanité en la matière, il convient de ne pas sous-estimer l’ampleur du défi technologique.</p>
+      <p class="paragraph">Une importante question de recherche demeure sans réponse : l’intelligence artificielle générale et la bêtise artificielle générale émergeront-elles indépendamment l’une de l’autre, ou les progrès de l’une accéléreront-ils ceux de l’autre ?</p>
+      <p class="paragraph">Si cette dernière hypothèse se vérifie, la singularité de Kurzweil pourrait bien être le moment où la bêtise humaine et la bêtise artificielle fusionneront en une forme inédite de superbêtise.</p>
+      <p class="paragraph">Les implications pour l’humanité sont difficiles à évaluer.</p>
+      <p class="paragraph">Heureusement, nous avons déjà commencé à en confier l’évaluation à l’intelligence artificielle.</p>
+    </div>
+  </article>
+  </main>
+  <footer class="foot">
+    <div class="foot-inner">
+      <span>© 2026 Christophe de Landtsheer</span>
+      <a href="https://accidentalx.github.io/">Another entrance to the OEUVRE</a>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var lang = new URLSearchParams(window.location.search).get('lang');
+      if (lang !== 'es' && lang !== 'fr') lang = 'en';
+      document.body.setAttribute('data-language', lang);
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.languages a').forEach(function(link) {
+        if (link.dataset.lang === lang) link.setAttribute('aria-current', 'page');
+      });
+    })();
+  </script>
+</body>
+</html>
